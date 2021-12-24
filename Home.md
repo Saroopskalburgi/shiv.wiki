@@ -1,4 +1,2 @@
-Welcome to the shiv wiki!
-name-saroop sk
-adress-gokul road hubli
-hobbies-playing cricket![robot](https://th.bing.com/th/id/OIP.eY2pIssVBT5xqYySoIzhBAHaNT?pid=ImgDet&rs=1)
+|name|photos|hobbies|others|
+|saroop|https://www.airforce-technology.com/wp-content/uploads/sites/4/2021/05/Rafale-e1622458802433.jpg|cricket|civil engineering|
